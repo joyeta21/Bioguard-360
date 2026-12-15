@@ -585,17 +585,16 @@ export function App() {
       {/* Main Content */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-6 space-y-6">
         {/* Sector Context Banner */}
-        <div className="bg-white border border-emerald-200 rounded-xl p-3.5 flex flex-wrap items-center justify-between gap-3 shadow-sm">
-          <div className="flex items-center gap-2.5 text-sm">
-            <span className="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs">
+        <div className="bg-white border border-emerald-200 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 shadow-sm">
+          <div className="flex flex-wrap items-center gap-2 text-sm">
+            <span className="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs shrink-0">
               {currentSector.contextId}
             </span>
             <span className="font-semibold text-slate-800">{currentSector.name}</span>
-            <span className="text-slate-400">•</span>
-            <span className="text-xs text-slate-600">
-              Issuer: <strong>{currentSector.issuerRole}</strong> → End Point:{' '}
-              <strong>{currentSector.endPoint}</strong>
-            </span>
+          </div>
+          <div className="text-xs text-slate-600">
+            Issuer: <strong>{currentSector.issuerRole}</strong> → End Point:{' '}
+            <strong>{currentSector.endPoint}</strong>
           </div>
           {offlineMode && (
             <span className="text-xs font-semibold text-amber-800 bg-amber-100 px-2.5 py-1 rounded-lg">

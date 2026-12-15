@@ -3,14 +3,22 @@
   "short_name": "BIOGUARD 360",
   "description": "Multi-Sector Hazardous Waste Segregation & Chain-of-Custody Platform",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#ecfdf5",
   "theme_color": "#065f46",
   "icons": [
     {
-      "src": "/vite.svg",
+      "src": "/icon-192.png",
       "sizes": "192x192",
-      "type": "image/svg+xml"
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
